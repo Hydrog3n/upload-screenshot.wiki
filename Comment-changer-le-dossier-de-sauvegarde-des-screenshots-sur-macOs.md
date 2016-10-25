@@ -1,4 +1,4 @@
-Cela vaut pour tous les screenshots effectués avec les touches `cmd`+`shift`+`3` ou `cmd`+`shift`+`4`
+Cela vaut pour tous les screenshots effectués avec les touches `cmd`+`shift`+`3` ou `cmd`+`shift`+`4` ou `cmd`+`shift`+`4`+`space`(Screen d'une fenêtre)
 
 Ouvrir un terminal
 ```shell
